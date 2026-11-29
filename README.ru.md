@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/theoron-apps/Outputs/releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/Outputs?style=flat-square&label=&color=3f7561" alt="Release"></a>
   <img src="https://img.shields.io/badge/macOS-14.2%2B-555?style=flat-square" alt="macOS 14.2+">
+  <a href="https://theoron.app/ru/outputs"><img src="https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-theoron.app-3f7561?style=flat-square&logo=safari&logoColor=white" alt="theoron.app"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a></p>
