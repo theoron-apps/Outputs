@@ -12,6 +12,11 @@
 
 <p align="center"><a href="README.ru.md">Русский</a></p>
 
+> [!IMPORTANT]
+> **Outputs is in open beta.** The app is still taking shape, so some things may not work as expected yet. It is provided “as is”, without warranty of any kind, and the developer is not liable for any problems that may arise from its use.
+>
+> You can help it grow: if something breaks or behaves oddly, please [report it in Issues](../../issues/new/choose). Every report makes the next release better — thank you for testing!
+
 ## Features
 
 - **Many outputs, one sound.** Pick any outputs from the menu bar and your Mac plays to all of them at the same time.
